@@ -283,12 +283,12 @@ La recepción genérica fue corregida utilizando:
 
 
 ```c
-HAL\_I2C\_Master\_Seq\_Receive\_DMA(
-    \&hi2c1,
+HAL_I2C_Master_Seq_Receive_DMA(
+    &hi2c1,
     address,
     buffer,
     length,
-    I2C\_FIRST\_AND\_LAST\_FRAME);
+    I2C_FIRST_AND_LAST_FRAME);
 ```
 
 
